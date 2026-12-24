@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+.card { width:1064px; height:540px; background:var(--pale); border-radius:20px; padding:36px 32px 0 40px; }
+.row { display:grid; grid-template-columns:172px 1fr; }
+.row + .row { margin-top:34px; }
+.mode { font-size:24px; font-weight:700; color:var(--cobalt); line-height:1.15; padding-top:7px; }
+.mode span { display:block; margin-top:6px; font-size:16px; font-weight:400; color:var(--ink); line-height:1.3; padding-right:28px; }
+.stages { position:relative; display:grid; grid-template-columns:repeat(4,1fr); column-gap:18px; }
+.stages::before { content:''; position:absolute; left:20px; top:21px; height:3px; width:var(--w); background:var(--cobalt); }
+.stages::after { content:''; position:absolute; left:calc(20px + var(--w)); top:14.5px; border:8px solid transparent; border-left:13px solid var(--cobalt); }
+.last::after { display:none; }
+.n { position:relative; z-index:1; width:44px; height:44px; border-radius:50%; background:#fff; border:3px solid var(--cobalt); display:grid; place-items:center; font-size:20px; font-weight:700; color:var(--cobalt); }
+.hinge .n { background:var(--signal); color:var(--ink); border-color:var(--ink); }
+h2 { margin-top:12px; font-size:21px; font-weight:700; line-height:1.15; }
+p { margin-top:5px; font-size:17px; line-height:1.32; color:#2C3566; }
+</style>
+<div class="card">
+ <div class="row"><div class="mode">Explore<span>You choose. Verdicts are advice.</span></div><div class="stages" style="--w:625px">
+  <div><div class="n">1</div><h2>Literature</h2><p>Gaps listed, every paper ID checked</p></div>
+  <div><div class="n">2</div><h2>Idea</h2><p>One idea, its premise and top 3 objections</p></div>
+  <div><div class="n">3</div><h2>Novelty</h2><p>Each part judged, 5 closest papers read</p></div></div></div>
+ <div class="row"><div class="mode">Commit<span>Gates apply. A gray zone is a fail.</span></div><div class="stages" style="--w:792px">
+  <div class="hinge"><div class="n">4</div><h2>Kill-test</h2><p>The rule written in advance is passed</p></div>
+  <div><div class="n">5</div><h2>Method, theory</h2><p>No proof marked false or with a gap</p></div>
+  <div><div class="n">6</div><h2>Experiment</h2><p>Plan and gates fixed before results</p></div>
+  <div><div class="n">7</div><h2>Code, spend</h2><p>Two clean audits, a cost cap, your go</p></div></div></div>
+ <div class="row"><div class="mode"></div><div class="stages last" style="--w:420px">
+  <div><div class="n">8</div><h2>Results</h2><p>Each claim marked yes, partial or no</p></div>
+  <div><div class="n">9</div><h2>Paper</h2><p>No open TODO left in the text</p></div>
+  <div><div class="n">10</div><h2>Review</h2><p>Blockers fixed or stated as limits</p></div></div></div>
+</div>

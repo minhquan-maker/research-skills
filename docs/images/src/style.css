@@ -1,0 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&display=swap');
+:root { --cobalt:#1F3FC4; --deep:#14257A; --pale:#EEF1FD; --line:#9DB0F7; --signal:#FFC93C; --ink:#10163A; }
+* { box-sizing:border-box; margin:0; }
+html, body { background:transparent; font-family:'Bricolage Grotesque', sans-serif; color:var(--ink); }

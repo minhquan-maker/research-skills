@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+.banner { position:relative; width:1200px; height:360px; background:var(--cobalt); border-radius:24px; overflow:hidden; color:#fff; }
+.text { position:absolute; left:64px; top:84px; width:500px; }
+h1 { font-size:76px; line-height:1; font-weight:700; letter-spacing:-.03em; }
+p { margin-top:24px; font-size:27px; line-height:1.32; color:#DCE4FF; }
+svg { position:absolute; inset:0; }
+</style>
+<div class="banner"><svg id="s" width="1200" height="360"></svg>
+<div class="text"><h1>Research skills</h1><p>14 skills that make Claude Code test an idea before you spend a month on it</p></div></div>
+<script>
+// Each line is an idea, each bar a stage. Ideas wander while exploring (bars 1-3) and run straight after the kill-test (bar 4).
+const N=17, X0=600, STEP=56, G=[...Array(10)].map((_,i)=>650+i*STEP), WIN=8;
+const stop=[1,0,2,3,1,3,5,3,99,6,3,4,2,3,0,2,1];
+const ease=t=>t*t*(3-2*t), clamp=t=>Math.max(0,Math.min(1,t));
+const y=(i,x)=>{ const t=clamp((x-X0)/(G[9]-X0)), w=1-ease(clamp((x-X0)/(G[3]-X0)));
+  return 180+(i-WIN)*17.5*(1-.62*ease(t))+Math.sin(x/31+i*2.1)*9*w; };
+let o='';
+for(let i=0;i<N;i++){ const win=i===WIN, end=win?1210:G[stop[i]]; let d='';
+  for(let x=X0;x<=end;x+=3) d+=(d?'L':'M')+x+' '+y(i,x).toFixed(1);
+  o+=`<path d="${d}" fill="none" stroke="${win?'#FFC93C':'#9DB0F7'}" stroke-width="${win?6:2.5}" stroke-linecap="round"/>`;
+  if(!win) o+=`<circle cx="${end}" cy="${y(i,end).toFixed(1)}" r="5" fill="#fff"/>`; }
+let bars='';
+G.forEach((x,g)=>{ const ys=[...Array(N).keys()].filter(i=>i===WIN||stop[i]>=g).map(i=>y(i,x)); const a=Math.min(...ys)-15,b=Math.max(...ys)+15;
+  bars+=`<rect x="${x-1.5}" y="${a}" width="3" height="${b-a}" rx="1.5" fill="#fff" opacity=".55"/>`; });
+s.innerHTML=bars+o;
+</script>
