@@ -37,7 +37,19 @@ go-ahead.
   `location | quoted text | what quantity the sentence says it is | evidence file and key | stored value | verdict`.
   Verdicts: match / rounding / **wrong quantity** / mismatch / no evidence / overclaim. Matching digits are not enough:
   a correct number described as a different quantity (any-unit rate called per-turn, best seed called mean) is an error.
-- **Citations.** For each `\cite`, open the cited paper and return
+- **Citations, first pass by tool.** Run refchecker on the `.bib`, never on the unpublished PDF: with a `.bib` it only
+  sends titles, authors and IDs to public indexes. The pin is the commit we scanned for risky
+  calls; look at the diff before moving it.
+
+  ```bash
+  uvx --python 3.13 --from git+https://github.com/markrussinovich/refchecker@f82f71bcdb500ba8bda1879a595595108f58bab8 \
+    academic-refchecker --paper refs.bib --report-file refcheck.json
+  ```
+
+  Do not pass `--llm-provider` or an AI-text detection key. The output is a list of leads, not verdicts: open every
+  "could not verify" and "mismatch" by hand. Real papers get flagged (a proceedings site it cannot read, a dataset, one
+  author under two names, arXiv year against venue year), and two entries with the same title are merged into one.
+- **Citations, second pass by reading.** For each `\cite`, open the cited paper and return
   `key | exists (URL) | metadata correct | sentence it supports | SUPPORTS / WEAK / WRONG`. The dangerous ones are real
   papers that do not say what the sentence claims.
 

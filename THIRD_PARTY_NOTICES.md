@@ -1,6 +1,6 @@
 # Third-party notices
 
-Some skills adapt or condense work by others. Every source below uses the MIT license. Checked on 2026-12-24.
+Some skills adapt or condense work by others. Every source below uses the MIT license. Checked on 2026-12-26.
 
 | Source | Copyright line | Used in |
 |:--|:--|:--|
@@ -8,6 +8,10 @@ Some skills adapt or condense work by others. Every source below uses the MIT li
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Copyright (c) 2025 K-Dense Inc. | `research-experiment-design` (from `experimental-design`), `research-rigor-audit` (from `peer-review`) |
 | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | Copyright (c) 2025 Claude AI Research Skills Contributors | `research-paper-writing` (condensed from `ml-paper-writing`) |
 | [wentorai/research-plugins](https://github.com/wentorai/research-plugins) | Copyright (c) 2026 Wentor AI | `tikz-figures` (generic guide, from `latex-drawing-guide`) |
+| [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | Copyright (c) 2025 Hardik Pandya | `research-paper-writing` (machine-sounding prose pass) |
+
+`research-rigor-audit` runs [markrussinovich/refchecker](https://github.com/markrussinovich/refchecker) (MIT) as an external
+tool. Its code is not in this repository.
 
 `tikz-figures` also points to examples in [xinychen/awesome-latex-drawing](https://github.com/xinychen/awesome-latex-drawing)
 (MIT, Copyright (c) 2019 Xinyu Chen). The literature funnel in `litcrawl` and the section checklist in

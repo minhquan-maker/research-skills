@@ -67,6 +67,25 @@ verbs early in the sentence; delete filler words ("actually," "basically," "a bi
 **Precision over brevity** (Jacob Steinhardt): one term per concept, used consistently
 throughout — switching between synonyms for the same idea reads as imprecision, not elegance.
 
+## Machine-sounding prose pass
+
+Do this after the content is settled. Return `location | quoted text | problem | suggested wording` and let the author
+decide; do not rewrite the section in one go.
+
+- **Empty importance:** "plays a crucial role", "the implications are significant". Name the effect or cut it.
+- **Inflated words:** delve, leverage, pivotal, comprehensive, seamless, underscore, landscape. Use the plain word.
+- **Throat-clearing:** "it is worth noting that", "in this section, we will". Start with the point.
+- **Staged contrast:** "not X, but Y" when nobody claimed X. State Y.
+- **Reflex rhythm:** lists of three by habit, a one-line punch at the end of every paragraph, runs of em dashes.
+
+**Never cut to sound human:** scope ("on 7 of 8 datasets"), hedges that carry real uncertainty, "all" or "every" when it
+was checked, technical adverbs ("randomly", "jointly"), and the passive where the actor does not matter. General
+anti-slop rules ban all of these, and in a paper that turns a true sentence into an overclaim.
+
+A tool that promises to beat AI or plagiarism detectors is not an edit. Disclose AI use as the venue asks.
+
+Adapted from [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) (MIT).
+
 ## Paper structure checklist
 
 ```

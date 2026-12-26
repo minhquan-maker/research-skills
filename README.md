@@ -97,6 +97,7 @@ The defaults come from machine learning and security. Three edits cover most oth
 - **AI checkers share blind spots.** A clean verdict means that no error was found. An expert still has to read the main theorems and claims.
 - **Novelty is never proved.** The search covers what it covers, on the day it ran. The skill asks for a list of what was not searched.
 - **Some steps need more than one model.** `novelty-check` and `code-audit` ask for a second, independent judge.
+- **The citation checker is a separate download.** `research-rigor-audit` runs [refchecker](https://github.com/markrussinovich/refchecker) through `uvx`. It needs [uv](https://docs.astral.sh/uv/) and a network connection, and what it flags still has to be opened by hand.
 - **Two optional helpers are not included:** the `scripts/litcrawl/` search scripts (the skill describes the manual route) and the `ralph-loop` plugin.
 
 ## Repository
@@ -109,6 +110,6 @@ The defaults come from machine learning and security. Three edits cover most oth
 
 ## Credits and license
 
-[MIT](LICENSE). Several skills adapt MIT-licensed work by [wanshuiyin](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep), [K-Dense](https://github.com/K-Dense-AI/scientific-agent-skills), [Orchestra Research](https://github.com/Orchestra-Research/AI-Research-SKILLs) and [Wentor AI](https://github.com/wentorai/research-plugins). [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) lists what came from where.
+[MIT](LICENSE). Several skills adapt MIT-licensed work by [wanshuiyin](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep), [K-Dense](https://github.com/K-Dense-AI/scientific-agent-skills), [Orchestra Research](https://github.com/Orchestra-Research/AI-Research-SKILLs), [Wentor AI](https://github.com/wentorai/research-plugins) and [Hardik Pandya](https://github.com/hardikpandya/stop-slop). [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) lists what came from where.
 
 The skills and this page were written with the help of Claude Code.
