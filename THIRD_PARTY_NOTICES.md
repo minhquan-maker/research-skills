@@ -20,6 +20,10 @@ its authors where it is used.
 
 The images use the font Bricolage Grotesque (SIL Open Font License 1.1). The font file is not in this repository.
 
+Some rules were written after reading other projects, with no text or code copied: the screening rules in `litcrawl`
+after [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) (CC BY-NC 4.0), and the
+retraction and reference checks after [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman) (MIT).
+
 ## MIT license text, which applies to each source above
 
 Permission is hereby granted, free of charge, to any person obtaining a copy

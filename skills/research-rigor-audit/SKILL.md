@@ -58,3 +58,8 @@ Adapted from `paper-claim-audit` and `citation-audit` in the same ARIS repo (MIT
 ## 5. Before a section is done
 Citations verified, limitations name the real ones found here, PDF rebuilt, and the paper grepped for file
 paths, stage names, hashes and audit talk.
+
+## Reference and claim checks
+- Compare title, year and venue in each `.bib` entry with the DOI or arXiv record; a mismatch is a finding.
+- List every index that could not be checked and mark the coverage as partial.
+- Do not write "verified", "confirmed" or "reproduced" without naming the evidence file.

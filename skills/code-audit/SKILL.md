@@ -25,3 +25,6 @@ Two different models audit the same frozen hash, independently, and both are cle
 
 After **2** fix rounds without a clean result, stop patching: cut features until the path is small.
 Report what was not checked.
+
+## Run outputs
+- A long or paid run writes metric rows to a file, and a check after the run fails if an expected metric is missing.
